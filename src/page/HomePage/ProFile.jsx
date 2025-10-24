@@ -18,7 +18,7 @@ function ProFile() {
     return (
 
         <>
-            <div className='w-[90%] sm:w-[65%] mt-5 mx-auto flex flex-col xl:flex-row'>
+            <div className='w-[90%] sm:w-[80%] 2xl:w-[65%] mt-5 mx-auto flex flex-col xl:flex-row'>
                 <div className='w-full xl:w-[18%] flex flex-col gap-10'>
                     <div className='flex gap-5 pt-4'>
                         <div className='overflow-hidden aspect-square w-13 h-13 border-1 border-gray-300 w-min rounded-full flex justify-center items-center'>

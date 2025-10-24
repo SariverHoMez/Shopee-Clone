@@ -6,7 +6,7 @@ function Header() {
     const { HeaderTag } = dataItem
     return (
         <>
-            <nav className='sticky top-0 w-full bg-primary py-2'>
+            <nav className='sticky top-0 z-30 w-full bg-primary py-2'>
 
                 <div className='w-[90%] 2xl:w-[65%] max-w-[1600px] mx-auto flex flex-col gap-5'>
                     <div className='hidden sm:flex justify-between'>

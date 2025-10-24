@@ -12,7 +12,7 @@ function HomePage() {
   return (
     <>
         <div className='bg-white border-gray-300/50 border-b-1'>
-          <div className='w-[80%] sm:w-[65%] mx-auto py-8'>
+          <div className='w-[80%] 2xl:w-[65%] mx-auto py-8'>
             <div className='flex flex-col sm:flex-row gap-1'>
               <div className='w-full sm:w-2/3'><img className='w-full h-full object-fit' src={One} alt="" /></div>
               <div className='w-full sm:w-1/3 flex flex-row sm:flex-col gap-1'>
@@ -35,7 +35,7 @@ function HomePage() {
           </div>
         </div>
         <div className='py-5 '>
-          <div className='w-[80%] sm:w-[65%] mx-auto'>
+          <div className='w-[80%] 2xl:w-[65%] mx-auto'>
             <div><img className='w-full h-full' src={Four} alt="" /></div>
             <div className='bg-white mt-5'>
               <h1 className='p-5 text-gray-500'>หมวดหมู่</h1>
